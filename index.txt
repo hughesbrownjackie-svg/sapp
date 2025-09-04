@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sapphire Mine NFT</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #0a0f1f, #1a1f3a);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 50px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      color: #00d4ff;
+    }
+    header p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+    .cta {
+      margin-top: 30px;
+    }
+    .cta a {
+      background: #00d4ff;
+      color: black;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .cta a:hover {
+      background: #009ec2;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #00d4ff;
+    }
+    footer {
+      padding: 20px;
+      font-size: 0.9em;
+      background: #0a0f1f;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sapphire Mine NFT</h1>
+    <p>A rare digital collection inspired by the beauty of sapphires.</p>
+    <div class="cta">
+      <a href="#">Join the Discord</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>About the Collection</h2>
+    <p>The Sapphire Mine NFT collection is a limited-supply project designed for collectors who value rarity, art, and community. 
+    Each NFT represents a unique sapphire, crafted with care and brilliance.</p>
+  </section>
+
+  <section>
+    <h2>Roadmap</h2>
+    <p>✅ Launch Discord Community<br>
+       ✅ Website Live<br>
+       🚀 NFT Minting (Coming Soon)<br>
+       🌐 Partnerships & Collabs<br>
+       🎉 Exclusive Holder Rewards</p>
+  </section>
+
+  <section>
+    <h2>Get Involved</h2>
+    <p>Become part of the Sapphire Mine community and secure your place in this exclusive digital legacy.</p>
+    <div class="cta">
+      <a href="#">Mint Coming Soon</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sapphire Mine NFT Project. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
